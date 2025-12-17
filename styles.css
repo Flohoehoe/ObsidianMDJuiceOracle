@@ -1,0 +1,32 @@
+/* NPC Dialog Grid Styles */
+.juice-oracle-grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.juice-oracle-grid-item {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--background-secondary);
+    transition: background-color 0.2s ease;
+}
+
+.juice-oracle-grid-item:hover {
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+}
+
+.juice-oracle-grid-item.current-pos {
+    border-color: var(--interactive-accent);
+    box-shadow: 0 0 0 2px var(--interactive-accent);
+}
+
+.juice-oracle-grid-item.past-tense {
+    font-style: italic;
+    opacity: 0.9;
+}

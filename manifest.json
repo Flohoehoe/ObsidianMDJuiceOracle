@@ -1,0 +1,10 @@
+{
+	"id": "juice-oracle-plugin",
+	"name": "Juice Oracle",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "A Solo RPG Engine plugin based on the Juice Oracle.",
+	"author": "Flohoehoe",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
